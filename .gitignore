@@ -1,0 +1,14 @@
+**/target/
+**/build/
+**/dist/
+**/nbproject/private/
+.idea/
+.vscode/
+*.iml
+*.class
+*.log
+~$*
+.env
+.env.*
+Thumbs.db
+.DS_Store
